@@ -14,7 +14,7 @@
 
                 opencode = {
                     executable = "${pkgs.opencode}/bin/opencode";
-                    profile = "/home/${userName}/.config/firejail/opencode.profile}";
+                    profile = "/home/${userName}/.config/firejail/opencode.profile";
                 };
             };
         };
