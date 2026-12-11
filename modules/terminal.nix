@@ -11,10 +11,11 @@
             nixpkgs.from.stable.tmux        # terminal multiplexer
 
             # tools
-            nixpkgs.from.stable.btop
-            nixpkgs.from.stable.pfetch
-            nixpkgs.from.stable.tree
-            nixpkgs.from.stable.unzip
+            nixpkgs.from.stable.vivid       # generator for LS_COLORS with support for multiple color themes
+            nixpkgs.from.stable.btop        # resource monitor
+            nixpkgs.from.stable.pfetch      # pretty system information tool written in POSIX sh
+            nixpkgs.from.stable.tree        # command to produce a depth indented directory listing
+            nixpkgs.from.stable.unzip       
             nixpkgs.from.stable.zip
         ];
 
