@@ -8,6 +8,7 @@
 
             # terminal setup
             nixpkgs.from.stable.alacritty   # cross-platform, GPU-accelerated terminal emulator 
+            nixpkgs.from.stable.wezterm     # GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
             nixpkgs.from.stable.tmux        # terminal multiplexer
 
             # tools
